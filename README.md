@@ -102,3 +102,7 @@ SSL/TLS mode **Full** — never Flexible, which causes a redirect loop.
 
 Secure Supplies Group / Donatelli LLC · [securesupplies.us](https://securesupplies.us)
 24/7 Desk (520) 435-1881 · Fuel Desk (818) 922-4583
+
+
+## Maintainer operating guide
+See docs/OPERATIONS_GUIDE.md and AGENTS.md before editing the catalogue or generator. A successful scheduled build, sitemap ping or IndexNow submission is not proof that every upstream listing is current, every product is available, or an order has been placed. Verify the exact workflow run and upstream source response before making current-availability claims.
